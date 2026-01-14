@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ChangesetViewLibrary/ChangesetViewLibrary.csproj" />
+  <Project Path="MultiTfmLibrary/MultiTfmLibrary.csproj" />
+</Solution>
